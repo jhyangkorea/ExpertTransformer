@@ -1,6 +1,9 @@
 # ExpertTransformer
 Expert Transformer (ET) is a fine-grained Mixture-of-Experts (MoE) building block for Transformer architectures that enables specialization at both the sequence and token levels. The module replaces standard self-attention and feed-forward sublayers with routed attention experts and routed FFN experts
 
+Janghoon Yang, Expert Transformer: Fine-Grained Mixture-of-Experts for Time-Series forecasting, Expert Systems with Applications,
+Volume 324, 2026, https://doi.org/10.1016/j.eswa.2026.132634.
+
 # How to Use This Code
 1. Install Requirements
 
